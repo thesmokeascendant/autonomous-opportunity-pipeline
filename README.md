@@ -1,16 +1,4 @@
-agent-demo/
-├── scraper.py
-├── processor.py
-├── storage.py
-├── reporter.py
-├── run.py
-├── requirements.txt
-├── README.md
-└── report.md
-
 scraper → processor → storage → reporter
-
-Das ist schon wertvoll wirklisch. 
 
 
 # Autonomous Opportunity Pipeline
